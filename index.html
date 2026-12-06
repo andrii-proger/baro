@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BARO — жіночий одяг для стильних образів на кожен день.">
+<title>BARO — жіночий одяг</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">БЕЗКОШТОВНА ДОСТАВКА ВІД 2 000 ГРН · ВІДПРАВКА В ДЕНЬ ЗАМОВЛЕННЯ ДО 14:00</div>
+<header class="header">
+<button class="iconbtn menu" id="menu-toggle" type="button" aria-label="Відкрити меню" aria-controls="main-nav" aria-expanded="false">☰</button>
+<a class="logo" href="#">BARO</a>
+<nav class="nav" id="main-nav"><a href="#catalog">Каталог</a><a href="#categories">Категорії</a><a href="#about">Про нас</a><a href="#contacts">Контакти</a></nav>
+<div class="actions"><button class="iconbtn" aria-label="Пошук" onclick="document.getElementById('search').focus()">⌕</button><button class="iconbtn" aria-label="Кошик" onclick="toggleCart()">♧<span class="count" id="cart-count">0</span></button></div>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy"><span class="eyebrow">BARO · WOMEN'S WEAR</span><h1>Твій стиль.<br>Твої правила.</h1><p>Одяг, у якому комфортно бути собою. Обирай речі для щоденних образів та особливих моментів.</p><a class="btn" href="#catalog">Переглянути каталог</a></div>
+<div class="hero-img" role="img" aria-label="Жіночий образ у стильному одязі"></div>
+</section>
+<div class="benefits"><div><strong>Доставка по Україні</strong><span>Зручна доставка до відділення</span></div><div><strong>Безкоштовна доставка</strong><span>На замовлення від 2 000 грн</span></div><div><strong>Швидка відправка</strong><span>Замовлення до 14:00 — того ж дня</span></div></div>
+<section class="section" id="categories"><div class="section-head"><div><span class="eyebrow">Знайди свій образ</span><h2>Категорії</h2></div></div>
+<div class="categories">
+<a class="category" href="#catalog" onclick="setFilter('Пальта')"><img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=700&q=80" alt="Пальта"><span>Пальта</span></a>
+<a class="category" href="#catalog" onclick="setFilter('Жакети')"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80" alt="Жакети"><span>Жакети</span></a>
+<a class="category" href="#catalog" onclick="setFilter('Джинси')"><img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=80" alt="Джинси"><span>Джинси</span></a>
+<a class="category" href="#catalog" onclick="setFilter('Кардигани')"><img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=700&q=80" alt="Кардигани"><span>Кардигани</span></a>
+</div></section>
+<section class="section catalog" id="catalog"><div class="section-head"><div><span class="eyebrow">Нова колекція</span><h2>Обирай своє</h2></div><div class="filters"><button class="filter active" onclick="setFilter('Усі')">Усі</button><button class="filter" onclick="setFilter('Пальта')">Пальта</button><button class="filter" onclick="setFilter('Жакети')">Жакети</button><button class="filter" onclick="setFilter('Джинси')">Джинси</button><button class="filter" onclick="setFilter('Кардигани')">Кардигани</button></div></div>
+<input id="search" placeholder="Пошук товару..." style="width:100%;max-width:300px;padding:12px 4px;margin:0 0 25px;border:0;border-bottom:1px solid #ccc;background:transparent;outline:0" oninput="renderProducts()">
+<div class="products" id="products"></div>
+</section>
+<section class="story" id="about"><div class="story-img"></div><div class="story-copy"><span class="eyebrow">Про BARO</span><h2>Простота, що має характер.</h2><p>Ми збираємо колекцію речей, які легко поєднувати між собою. У BARO ти знайдеш актуальні моделі, базові кольори та комфорт на кожен день.</p><a class="btn" href="#catalog">Знайти свій образ</a></div></section>
+<section class="newsletter"><span class="eyebrow">Будь у курсі новинок</span><h2>Першою дізнавайся про нове</h2><p>Залиш email — повідомимо про нові надходження та акції.</p><form class="subscribe" onsubmit="event.preventDefault();toast('Дякуємо! Форма поки демонстраційна.');"><input type="email" placeholder="Твій email" required><button>Підписатися →</button></form></section>
+</main>
+<footer class="footer" id="contacts"><div class="footgrid"><div><div class="footlogo">BARO</div><p>Жіночий одяг для твого власного стилю.</p><p>м. Полонне</p></div><div><h4>Покупцям</h4><div class="footlinks"><a href="#">Доставка й оплата</a><a href="#">Обмін та повернення</a><a href="#">Таблиця розмірів</a></div></div><div><h4>Каталог</h4><div class="footlinks"><a href="#catalog">Пальта</a><a href="#catalog">Жакети</a><a href="#catalog">Джинси</a><a href="#catalog">Кардигани</a></div></div><div><h4>Зв'язок</h4><div class="footlinks"><a href="https://instagram.com/baro_ua/" target="_blank" rel="noreferrer">Instagram @baro_ua</a><a href="https://instagram.com/baro_ua/" target="_blank" rel="noreferrer">Написати нам</a><span>Контактний email додамо</span></div></div></div><div class="copyright">© 2026 BARO. Усі права захищені. Демонстраційний макет магазину.</div></footer>
+<div class="drawer" id="drawer" onclick="if(event.target===this)toggleCart()"><div class="panel"><div class="paneltop"><h3>Кошик</h3><button class="close" onclick="toggleCart()">×</button></div><div id="cart-items"></div><div class="carttotal"><span>Разом</span><strong id="cart-total">0 грн</strong></div><button class="btn" style="width:100%" onclick="toast('Для оформлення замовлення підключимо WooCommerce або іншу систему.')">Оформити замовлення</button><p style="font-size:10px;color:#888">Демо: замовлення не надсилається.</p></div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
